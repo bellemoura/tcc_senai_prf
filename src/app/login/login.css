@@ -1,0 +1,86 @@
+main {
+    margin: -8px;
+    padding: 0px;
+    background-color: var(--cor-azul4);
+    height: 110vh;
+    overflow: hidden;
+}
+
+#login {
+    position: relative;
+    background-image: url(https://www.novaconcursos.com.br/portal/wp-content/uploads/2025/02/prf-scaled.webp);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 92vh;
+    box-shadow: inset 0 0 100px rgba(0, 0, 0, 1); /*sombra interna densa*/
+    overflow: hidden;
+
+}
+
+#login::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.6); 
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Garanta que o conteúdo fique acima do escurecimento */
+#login > * {
+    position: relative;
+    z-index: 1;
+}
+
+#login form {
+    background: rgba(11, 95, 168, 0.5);
+    /* background: rgba(255,255,255,0.1); */
+    padding: 32px 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 320px;
+    margin: 60px auto 0 auto;
+    position: relative;
+}
+
+#login h1 {
+    color: #fff;
+    text-align: center;
+    margin-top: 80px;
+    margin-bottom: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 3rem;
+    letter-spacing: 2px;
+}
+
+#login label {
+    color: #fff;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#login button {
+    background-color: var(--cor-azul2);
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+#copy {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 12px;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+}
